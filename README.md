@@ -1,28 +1,27 @@
-# Pedro Bitencourt 
+# Pedro Bitencourt
 
-Bacharelando em Sistemas de Informação. Foco no desenvolvimento FullStack.
+Desenvolvedor Java em início de carreira. Trabalho com **Java 21, Spring Boot, JPA/Hibernate e PostgreSQL** e, no front-end, com TypeScript e React.
 
-## ⚙️ Core Stack
+TCC defendido em Sistemas de Informação no IFSULDEMINAS, Campus Machado. Busco minha primeira vaga como desenvolvedor.
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+## Projetos
 
-## 🔬 Pesquisa e Desenvolvimento
+**[ClickSmile](https://github.com/p3drobitencourt/ClickSmile)** · Java 21, Spring Boot, JPA, PostgreSQL, Flyway, Angular
+Sistema de agendamento para clínicas odontológicas. Cada clínica só acessa os próprios dados, com isolamento na aplicação e no banco.
 
-- 🚧 **TCC - Tokenização de Ativos & Smart Contracts:** Desenvolvimento teórico e técnico de plataforma para intermediação de transações comerciais na cadeia de suprimentos do café via Blockchain. *(Em breve...)*
+**[Smart Barter](https://github.com/LuisGustavo52/smartBarter)** · NestJS, Next.js, PostgreSQL, Solidity
+Meu TCC, em dupla com [Luis Gustavo](https://github.com/LuisGustavo52). Leva para o digital a troca de insumos por sacas de café. Criei o indexador que grava os eventos da blockchain no banco, e o histórico deixou de se perder a cada reinício da rede.
 
-## 📦 Projetos em Destaque
+**[Retromaster](https://github.com/LuisGustavo52/CRUD-spring-tdi-II)** · Java 21, Spring Boot, Thymeleaf, JPA, MySQL
+Cadastro de máquinas e fabricantes, em dupla com Luis Gustavo. Fiz o módulo de fabricantes, da entidade às telas.
 
-| Projeto | Domínio/Stack | Link |
-| :--- | :--- | :--- |
-| **Sarca_Ardente** | ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) | [🔗 Repositório](https://github.com/p3drobitencourt/Sarca_ArdenteIBM) |
-| **Pimbastic Esports** | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) | [🔗 Repositório](https://github.com/p3drobitencourt/pimbastic_esports) |
-| **Dabar** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [🔗 Repositório](https://github.com/p3drobitencourt/Dabar) |
+**[Ranking de hospitais](https://github.com/p3drobitencourt/cd-ranking-hospitais-DATASUS)** · Python, Streamlit
+Análise das internações do SUS em Minas Gerais em 2024, em grupo de quatro, com dashboard interativo.
 
-## 🌐 Conecte-se comigo
+## Em estudo
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedro.b1tencourt2801@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-pedrobitencourt)
+Spring Security, Docker, GitHub Actions e Angular.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/) · [pedro.b1tencourt2801@gmail.com](mailto:pedro.b1tencourt2801@gmail.com)
