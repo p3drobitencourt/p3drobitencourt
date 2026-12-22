@@ -1,14 +1,14 @@
-<img src="assets/capa-commits.svg" width="100%" alt="Pedro Bitencourt, desenvolvedor Java. Frutos de café empilhados por hora do dia: cada um é um commit. Quase metade fica entre 18h e 6h.">
+<img src="assets/capa-ceu.jpg" width="100%" alt="Pedro Bitencourt, desenvolvedor Java. Vale com lavoura de café à noite, uma casa com a janela acesa e um céu com 368 estrelas, uma para cada commit.">
 
-Cada fruto aí em cima é um commit meu, na hora em que foi feito. São 368, de setembro de 2024 a dezembro de 2026. Os vermelhos são do ClickSmile, os amarelos são do Smart Barter e os verdes são de todo o resto.
+Cada estrela desse céu é um commit meu. São 368, de setembro de 2024 a dezembro de 2026, espalhadas pela hora em que saíram: a manhã à esquerda, a madrugada à direita. Quase metade é da noite.
 
 Moro em São João da Mata, cidade de 2.914 habitantes no Sul de Minas. Trabalho em um provedor de internet: atendo clientes, apoio a infraestrutura e fiz o site da empresa. Agora quero minha primeira vaga como desenvolvedor Java, remota, híbrida ou presencial.
 
 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/) ou em [pedro.b1tencourt2801@gmail.com](mailto:pedro.b1tencourt2801@gmail.com).
 
-<a href="https://github.com/p3drobitencourt/ClickSmile"><img src="assets/cartao-clicksmile.svg" width="100%" alt="Abrir o ClickSmile: agenda online para dentistas, em Java e Spring Boot. Uma clínica não vê a da outra."></a>
+<a href="https://github.com/p3drobitencourt/ClickSmile"><img src="assets/clicksmile-portas.jpg" width="100%" alt="Abrir o ClickSmile, agenda para dentistas em Java e Spring Boot. Quatro portas numa parede vermelha, só uma aberta: cada clínica só abre a própria porta."></a>
 
-<a href="https://github.com/LuisGustavo52/smartBarter"><img src="assets/cartao-smart-barter.svg" width="100%" alt="Abrir o Smart Barter, meu TCC em dupla com Luis Gustavo, sobre a troca de insumos por café. O histórico sumia a cada reinício. Fiz ele ficar."></a>
+<a href="https://github.com/LuisGustavo52/smartBarter"><img src="assets/smart-barter-graos.jpg" width="100%" alt="Abrir o Smart Barter, meu TCC em dupla com Luis Gustavo. Uma fila de grãos de café: cada troca por café fica registrada."></a>
 
 <details>
 <summary><b>Ver o que sei fazer, direto no código</b></summary>
