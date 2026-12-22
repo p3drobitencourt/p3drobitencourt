@@ -1,12 +1,14 @@
-<img src="assets/capa.svg" width="100%" alt="Pedro Bitencourt, desenvolvedor Java, do Sul de Minas. Ilustração de uma lavoura de café em que os grãos amadurecem do verde ao vermelho.">
+<img src="assets/capa.svg" width="100%" alt="Pedro Bitencourt, desenvolvedor Java. Frutos de café empilhados por hora do dia: cada um é um commit. Quase metade fica entre 18h e 6h.">
 
-Busco minha primeira vaga como desenvolvedor Java, com Spring Boot, JPA e PostgreSQL. Trabalho remoto, híbrido ou presencial.
+Cada fruto aí em cima é um commit meu, na hora em que foi feito. São 368, de setembro de 2024 a dezembro de 2026. Os vermelhos são do ClickSmile, os amarelos são do Smart Barter e os verdes são de todo o resto.
 
-[LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/) &nbsp; [pedro.b1tencourt2801@gmail.com](mailto:pedro.b1tencourt2801@gmail.com)
+Moro em São João da Mata, cidade de 2.914 habitantes no Sul de Minas. Trabalho em um provedor de internet: atendo clientes, apoio a infraestrutura e fiz o site da empresa. Agora quero minha primeira vaga como desenvolvedor Java, remota, híbrida ou presencial.
 
-<a href="https://github.com/p3drobitencourt/ClickSmile"><img src="assets/clicksmile.svg" width="100%" alt="Abrir o ClickSmile: agenda online para dentistas, em Java e Spring Boot. Cada clínica vê só os seus dados."></a>
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/) ou em [pedro.b1tencourt2801@gmail.com](mailto:pedro.b1tencourt2801@gmail.com).
 
-<a href="https://github.com/LuisGustavo52/smartBarter"><img src="assets/smart-barter.svg" width="100%" alt="Abrir o Smart Barter, meu TCC em dupla com Luis Gustavo: troca de insumos por café, em TypeScript, NestJS e Next.js."></a>
+<a href="https://github.com/p3drobitencourt/ClickSmile"><img src="assets/clicksmile.svg" width="100%" alt="Abrir o ClickSmile: agenda online para dentistas, em Java e Spring Boot. Uma clínica não vê a da outra."></a>
+
+<a href="https://github.com/LuisGustavo52/smartBarter"><img src="assets/smart-barter.svg" width="100%" alt="Abrir o Smart Barter, meu TCC em dupla com Luis Gustavo, sobre a troca de insumos por café. O histórico sumia a cada reinício. Fiz ele ficar."></a>
 
 <details>
 <summary><b>Ver o que sei fazer, direto no código</b></summary>
