@@ -17,13 +17,13 @@ Cada estrela da capa é um commit meu. São 368, de setembro de 2024 a dezembro 
 <a id="resumo"></a>
 ## Conheça Pedro em 30 segundos
 
-| | |
-|---|---|
-| **Busco** | Minha primeira vaga como desenvolvedor Java: estágio, trainee ou júnior em back-end |
-| **Construí** | [ClickSmile](https://github.com/p3drobitencourt/ClickSmile), agenda para clínicas, e [Smart Barter](https://github.com/LuisGustavo52/smartBarter), meu TCC em dupla |
-| **Estudo** | Sistemas de Informação no IFSULDEMINAS. TCC defendido, colação de grau prevista para abril de 2027 |
-| **Trabalho** | Provedor de internet, com atendimento e apoio à infraestrutura. Também fiz o site da empresa |
-| **Onde** | São João da Mata, MG. Prefiro remoto, aceito híbrido e presencial, e posso mudar de cidade |
+<table>
+<tr><th align="left">Busco</th><td>Minha primeira vaga como desenvolvedor Java: estágio, trainee ou júnior em back-end</td></tr>
+<tr><th align="left">Construí</th><td><a href="https://github.com/p3drobitencourt/ClickSmile">ClickSmile</a>, agenda para clínicas, e <a href="https://github.com/LuisGustavo52/smartBarter">Smart Barter</a>, meu TCC em dupla</td></tr>
+<tr><th align="left">Estudo</th><td>Sistemas de Informação no IFSULDEMINAS. TCC defendido, colação de grau prevista para abril de 2027</td></tr>
+<tr><th align="left">Trabalho</th><td>Provedor de internet, com atendimento e apoio à infraestrutura. Também fiz o site da empresa</td></tr>
+<tr><th align="left">Onde</th><td>São João da Mata, MG. Prefiro remoto, aceito híbrido e presencial, e posso mudar de cidade</td></tr>
+</table>
 
 <p>
 <a href="https://p3drobitencourt.github.io"><img src="assets/botao-portfolio.svg" alt="Abrir o portfólio"></a>
