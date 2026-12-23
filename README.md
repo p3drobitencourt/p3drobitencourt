@@ -2,8 +2,7 @@
 
 <sub>Cada estrela é um commit meu. 213 formam o dente do ClickSmile, e 56, o grão de café do Smart Barter. Contagem de dezembro de 2026.</sub>
 
-Construo APIs com Java, Spring Boot e PostgreSQL. **Procuro minha primeira vaga em back-end: júnior, trainee ou estágio.** Prefiro remoto, aceito híbrido e presencial, e posso mudar de cidade.
-
+Construo APIs com Java, Spring Boot e PostgreSQL. **Procuro minha primeira vaga em back-end:
 Defendi o TCC em Sistemas de Informação, no IFSULDEMINAS, e me formo em abril de 2027. Hoje trabalho em um provedor de internet, com atendimento e apoio à infraestrutura.
 
 **[Portfólio](https://p3drobitencourt.github.io)** · **[Currículo em PDF](https://p3drobitencourt.github.io/Pedro-Bitencourt-Curriculo.pdf)** · **[LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/)** · **[E-mail](mailto:pedro.b1tencourt2801@gmail.com)**
