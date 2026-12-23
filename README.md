@@ -2,7 +2,7 @@
 
 <sub>Cada estrela é um commit meu. 213 formam o dente do ClickSmile, e 56, o grão de café do Smart Barter. Contagem de dezembro de 2026.</sub>
 
-Construo APIs com Java, Spring Boot e PostgreSQL. **Procuro minha primeira vaga em back-end:
+Construo APIs com Java, Spring Boot e PostgreSQL. **Procuro minha primeira vaga em back-end: júnior ou trainee.**
 Defendi o TCC em Sistemas de Informação, no IFSULDEMINAS, e me formo em abril de 2027. Hoje trabalho em um provedor de internet, com atendimento e apoio à infraestrutura.
 
 **[Portfólio](https://p3drobitencourt.github.io)** · **[Currículo em PDF](https://p3drobitencourt.github.io/Pedro-Bitencourt-Curriculo.pdf)** · **[LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/)** · **[E-mail](mailto:pedro.b1tencourt2801@gmail.com)**
@@ -31,11 +31,11 @@ TypeScript, NestJS, Next.js, PostgreSQL e Solidity.
 
 | Área | O que usei |
 |---|---|
-| **Back-end** | Java, Spring Boot, Spring Data JPA, APIs REST |
-| **Banco de dados** | PostgreSQL, MySQL, Flyway |
-| **Testes e entrega** | JUnit 5, Mockito, Git, GitHub Actions |
-| **Também usei** | TypeScript, NestJS, Next.js, Python |
-| **Aprofundando** | Spring Security, Docker, Angular, testes de integração |
+| **Back-end** | Java 21, Spring Boot, Spring Data JPA, Hibernate, APIs REST, orientação a objetos |
+| **Banco de dados** | PostgreSQL, SQL, MySQL, Flyway |
+| **Testes e entrega** | JUnit 5, Mockito, Git, GitHub, GitHub Actions |
+| **Também usei** | TypeScript, NestJS, Next.js, React, Python |
+| **Aprofundando** | Spring Security, JWT, Docker, WebSocket, Angular, testes de integração |
 
 ## Também fiz
 
