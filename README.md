@@ -1,125 +1,51 @@
-<a id="inicio"></a>
-<a href="https://p3drobitencourt.github.io"><img src="assets/capa.svg" width="100%" alt="Pedro Bitencourt, back-end com Java, Spring Boot e PostgreSQL. Vale com lavoura de café à noite, uma casa com a janela acesa e um céu com 368 estrelas, uma para cada commit."></a>
+<a href="https://p3drobitencourt.github.io"><img src="assets/capa.svg" width="100%" alt="Pedro Bitencourt, desenvolvedor Java. Vale com lavoura de café à noite, uma casa com a janela acesa e um céu com 368 estrelas, uma para cada commit."></a>
 
-<p>
-<a href="#inicio"><picture><source media="(max-width: 543px)" srcset="assets/menu-inicio-m.svg"><img src="assets/menu-inicio.svg" alt="Início"></picture></a>
-<a href="#resumo"><picture><source media="(max-width: 543px)" srcset="assets/menu-resumo-m.svg"><img src="assets/menu-resumo.svg" alt="Conheça Pedro em 30 segundos"></picture></a>
-<a href="#projetos"><picture><source media="(max-width: 543px)" srcset="assets/menu-projetos-m.svg"><img src="assets/menu-projetos.svg" alt="Projetos"></picture></a>
-<a href="#engenharia"><picture><source media="(max-width: 543px)" srcset="assets/menu-engenharia-m.svg"><img src="assets/menu-engenharia.svg" alt="Engenharia e decisões técnicas"></picture></a>
-<a href="#conhecimentos"><picture><source media="(max-width: 543px)" srcset="assets/menu-conhecimentos-m.svg"><img src="assets/menu-conhecimentos.svg" alt="Conhecimentos"></picture></a>
-<a href="#trajetoria"><picture><source media="(max-width: 543px)" srcset="assets/menu-trajetoria-m.svg"><img src="assets/menu-trajetoria.svg" alt="Trajetória"></picture></a>
-<a href="#estudos"><picture><source media="(max-width: 543px)" srcset="assets/menu-estudos-m.svg"><img src="assets/menu-estudos.svg" alt="Estudos"></picture></a>
-<a href="#contato"><picture><source media="(max-width: 543px)" srcset="assets/menu-contato-m.svg"><img src="assets/menu-contato.svg" alt="Contato"></picture></a>
-</p>
+Sou de São João da Mata, no Sul de Minas. Trabalho em um provedor de internet e programo em Java nos meus projetos. Cada estrela da capa é um commit meu: são 368, e quase metade saiu à noite.
 
-Cada estrela da capa é um commit meu. São 368, de setembro de 2024 a dezembro de 2026, espalhadas pela hora em que saíram: a manhã à esquerda, a madrugada à direita. Quase metade é da noite.
+Defendi o TCC em dezembro e me formo em Sistemas de Informação, no IFSULDEMINAS, em abril de 2027. **Procuro minha primeira vaga como desenvolvedor: estágio, trainee ou júnior em back-end.** Prefiro remoto, aceito híbrido e presencial, e posso mudar de cidade.
 
-<a id="resumo"></a>
-## Conheça Pedro em 30 segundos
+**[Portfólio](https://p3drobitencourt.github.io)** · **[Currículo em PDF](https://p3drobitencourt.github.io/Pedro-Bitencourt-Curriculo.pdf)** · **[LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/)** · **[E-mail](mailto:pedro.b1tencourt2801@gmail.com)**
 
-<table>
-<tr><th align="left">Busco</th><td>Minha primeira vaga como desenvolvedor Java: estágio, trainee ou júnior em back-end</td></tr>
-<tr><th align="left">Construí</th><td><a href="https://github.com/p3drobitencourt/ClickSmile">ClickSmile</a>, agenda para clínicas, e <a href="https://github.com/LuisGustavo52/smartBarter">Smart Barter</a>, meu TCC em dupla</td></tr>
-<tr><th align="left">Estudo</th><td>Sistemas de Informação no IFSULDEMINAS. TCC defendido, colação de grau prevista para abril de 2027</td></tr>
-<tr><th align="left">Trabalho</th><td>Provedor de internet, com atendimento e apoio à infraestrutura. Também fiz o site da empresa</td></tr>
-<tr><th align="left">Onde</th><td>São João da Mata, MG. Prefiro remoto, aceito híbrido e presencial, e posso mudar de cidade</td></tr>
-</table>
+## Do primeiro repositório até aqui
 
-<p>
-<a href="https://p3drobitencourt.github.io"><img src="assets/botao-portfolio.svg" alt="Abrir o portfólio"></a>
-<a href="https://p3drobitencourt.github.io/Pedro-Bitencourt-Curriculo.pdf"><img src="assets/botao-curriculo.svg" alt="Currículo em PDF"></a>
-<a href="https://www.linkedin.com/in/-pedrobitencourt/"><img src="assets/botao-linkedin.svg" alt="LinkedIn"></a>
-<a href="mailto:pedro.b1tencourt2801@gmail.com"><img src="assets/botao-email.svg" alt="E-mail"></a>
-</p>
+<picture><source media="(max-width: 1011px)" srcset="assets/cafezal-m.svg"><img src="assets/cafezal.svg" width="100%" alt="Fileira de 53 pés de café, um por repositório, de 2023 a 2026. Os mais altos são ClickSmile e Smart Barter; antes deles aparecem os exercícios em C e o Dabar. Marcos: 2023, entrada na faculdade; 2025, entrada na Intertel; 2026, 2º lugar na Inovatec e TCC defendido."></picture>
 
-<a id="projetos"></a>
-## Projetos
+Cada pé de café é um repositório público em que trabalhei, na ordem em que comecei. Quanto mais alto, mais commits meus.
 
-<a href="https://github.com/p3drobitencourt/ClickSmile"><img src="assets/projeto-clicksmile.svg" width="100%" alt="ClickSmile, agenda para clínicas odontológicas. Ana e Bruno pedem as 9h ao mesmo tempo: o banco aceita um pedido, com resposta 201, e recusa o outro, com 409."></a>
+## ClickSmile
 
-Várias clínicas usam o mesmo sistema, e cada uma só enxerga os próprios dados. O banco impede dois pacientes no mesmo horário do mesmo dentista. Projeto de minha autoria, desenvolvido com apoio de agentes de IA.
+<a href="https://click-smile.vercel.app"><img src="assets/clicksmile.jpg" width="100%" alt="Telas do ClickSmile com dados de exemplo: a agenda semanal do dentista e, no celular do paciente, o aviso de que o horário acabou de ser reservado."></a>
 
-**[Ver o código](https://github.com/p3drobitencourt/ClickSmile)** | **[Abrir a demonstração](https://click-smile.vercel.app)** | **[Simular o conflito](https://p3drobitencourt.github.io/#engenharia)**
+Agenda para clínicas odontológicas. O paciente encontra o dentista no mapa, conversa pelo chat e marca a consulta. Se dois pacientes pedem o mesmo horário ao mesmo tempo, o banco aceita um só, e o outro recebe o aviso da imagem.
 
-<a href="https://github.com/LuisGustavo52/smartBarter"><img src="assets/projeto-smart-barter.svg" width="100%" alt="Smart Barter, adubo hoje, café na próxima safra. Etapas: proposta, aceite, entrega e liquidação. Ao lado, um insumo da vitrine com preço em sacas de café."></a>
+Várias clínicas usam o mesmo sistema, e cada uma só enxerga os próprios dados. O projeto é meu, feito com apoio de agentes de IA.
 
-O cafeicultor pega o insumo hoje e paga com sacas da próxima safra. O acordo vira um registro em blockchain. TCC em dupla com [Luis Gustavo Teodoro da Silva](https://github.com/LuisGustavo52). Minha parte: checkout, cálculo das sacas, notificações, histórico de transações e nota de reputação. É um MVP em rede local, e a tela usa dados de exemplo.
+Java 21, Spring Boot, Spring Data JPA, PostgreSQL e Angular. No código, veja [a trava de horário](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/resources/db/migration/V1__clicksmile_mvp.sql), [a separação entre clínicas](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/security/TenantAspect.java) e [os testes](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/test/java/projetosSpringcom/example/ClickSmile/service/AgendamentoServiceTest.java).
 
-**[Ver o código](https://github.com/LuisGustavo52/smartBarter)** | **[Ler no portfólio](https://p3drobitencourt.github.io/#smart-barter)**
+**[Abrir a demonstração](https://click-smile.vercel.app)** · **[Ver o código](https://github.com/p3drobitencourt/ClickSmile)**
 
-<details>
-<summary><b>Outros projetos</b></summary>
-<br>
+## Smart Barter, meu TCC
 
-| Projeto | O que é | Minha parte |
-|---|---|---|
-| [Chat com sockets](https://github.com/p3drobitencourt/EstudoChatUDP) | Conversa sem servidor, em Java puro | Projeto individual |
-| [Retromaster](https://github.com/LuisGustavo52/CRUD-spring-tdi-II) | Cadastro de máquinas com Spring Boot, em dupla | Módulo de fabricantes |
-| [Dabar](https://github.com/p3drobitencourt/Dabar) | Aplicativo Android de resumos em áudio, em grupo de quatro | Acesso a dados, metas, lembretes e navegação |
-| [Assistente RAG](https://github.com/p3drobitencourt/APIFLASK-ChatBot) | API que responde com base em textos próprios, usando o Gemini, em dupla | API em Flask e base em PostgreSQL com pgvector |
-| [Hospitais do SUS](https://github.com/LuisGustavo52/cd-ranking-hospitais-DATASUS) | Análise de internações em Minas Gerais, em grupo de quatro | Dashboard e revisão da limpeza e dos cálculos |
+<a href="https://github.com/LuisGustavo52/smartBarter"><img src="assets/smart-barter.jpg" width="100%" alt="Telas do Smart Barter com dados de exemplo: o histórico de uma troca, da proposta à liquidação, e o checkout que converte 25 toneladas de adubo em 38 sacas de café."></a>
 
-</details>
+O cafeicultor pega o adubo hoje e paga com sacas da próxima safra. O sistema calcula a troca e registra o acordo em blockchain, da proposta à liquidação.
 
-<a id="engenharia"></a>
-## Engenharia e decisões técnicas
+Fiz em dupla com [Luis Gustavo Teodoro da Silva](https://github.com/LuisGustavo52). Minha parte: checkout, cálculo das sacas, notificações, histórico e nota de reputação. A blockchain local perdia o histórico a cada reinício, então criei [um serviço que copia cada evento para o banco](https://github.com/LuisGustavo52/smartBarter/blob/main/api/src/historico/historico-indexer.service.ts). É um MVP em rede local.
 
-<details open>
-<summary><b>Como impedir dois agendamentos no mesmo horário?</b></summary>
-<br>
+TypeScript, NestJS, Next.js, PostgreSQL e Solidity.
 
-Conferir antes de gravar não basta: dois pedidos simultâneos veem o horário livre. No ClickSmile, uma [restrição de exclusão no PostgreSQL](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/resources/db/migration/V1__clicksmile_mvp.sql) recusa períodos sobrepostos do mesmo dentista, e a API responde [HTTP 409](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/config/ApiProblemDetailsAdvice.java).
+**[Ver o código](https://github.com/LuisGustavo52/smartBarter)**
 
-No [portfólio](https://p3drobitencourt.github.io/#engenharia), dá para simular os dois pedidos.
+## Também fiz
 
-</details>
+- **[Dabar](https://github.com/p3drobitencourt/Dabar)**, aplicativo Android de resumos em áudio, em grupo de quatro. Fiz o acesso a dados, as metas, os lembretes e a navegação. Java, Room e Firebase.
+- **[Retromaster](https://github.com/LuisGustavo52/CRUD-spring-tdi-II)**, cadastro de máquinas, em dupla. Fiz o módulo de fabricantes. Spring Boot, Thymeleaf e MySQL.
+- **[Chat com sockets](https://github.com/p3drobitencourt/EstudoChatUDP)**, conversa entre dois computadores, sem servidor. Java puro.
+- **[Assistente RAG](https://github.com/p3drobitencourt/APIFLASK-ChatBot)**, API que responde a partir de textos próprios, em dupla. Python, Flask, pgvector e Gemini.
+- **[Hospitais do SUS](https://github.com/LuisGustavo52/cd-ranking-hospitais-DATASUS)**, análise de internações em Minas Gerais, em grupo de quatro. Fiz o dashboard e revisei os cálculos. Python e Streamlit.
+- **easyGrão**, 2º lugar na feira Inovatec 2026, em equipe de quatro.
+- **Site da Intertel**, o provedor em que trabalho com atendimento e apoio à infraestrutura. React e TypeScript.
 
-<details>
-<summary><b>Como separar os dados de cada clínica?</b></summary>
-<br>
+## Estudando agora
 
-Em duas camadas. O [`TenantAspect`](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/security/TenantAspect.java) ativa um filtro do Hibernate, e as [políticas de Row Level Security](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/resources/db/migration/V11__enable_rls_policies.sql) conferem de novo no banco.
-
-</details>
-
-<details>
-<summary><b>Como guardar o histórico quando a blockchain local reinicia?</b></summary>
-<br>
-
-No Smart Barter, um [indexador](https://github.com/LuisGustavo52/smartBarter/blob/main/api/src/historico/historico-indexer.service.ts) lê cada evento e grava no banco. A [reputação](https://github.com/LuisGustavo52/smartBarter/blob/main/api/src/reputacao/reputacao.logic.ts) é calculada a partir desse histórico.
-
-</details>
-
-<a id="conhecimentos"></a>
-## Conhecimentos, com o código que os mostra
-
-| Conhecimento | Onde ver |
-|---|---|
-| API REST com Spring Boot | [`AgendamentoController`](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/controller/AgendamentoController.java) |
-| Tratamento de erros da API | [`ApiProblemDetailsAdvice`](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/config/ApiProblemDetailsAdvice.java) |
-| JPA, Hibernate e AOP | [`TenantAspect`](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/security/TenantAspect.java) |
-| SQL e Flyway | [23 migrations no PostgreSQL](https://github.com/p3drobitencourt/ClickSmile/tree/main/backend/src/main/resources/db/migration) |
-| Testes com JUnit 5 e Mockito | [`AgendamentoServiceTest`](https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/test/java/projetosSpringcom/example/ClickSmile/service/AgendamentoServiceTest.java) |
-| Orientação a objetos e threads | [Chat com sockets UDP e TCP](https://github.com/p3drobitencourt/EstudoChatUDP) |
-
-<a id="trajetoria"></a>
-## Trajetória
-
-- **2023:** início do bacharelado em Sistemas de Informação, no IFSULDEMINAS, campus Machado.
-- **2025:** entrada na Intertel, provedor de internet, onde sigo até hoje.
-- **2026:** início do ClickSmile, 2º lugar na feira Inovatec com o easyGrão, em equipe de quatro, e defesa do TCC.
-- **2027:** colação de grau prevista para abril.
-
-<a id="estudos"></a>
-## Estudos
-
-Agora: Spring Security, Docker, Angular e testes de integração. Já aparecem no ClickSmile, e estudo para dominar cada parte.
-
-Cursos: AWS Academy Generative AI Foundations (2026), CCNA: Introduction to Networks, da Cisco (2026), e Linux Unhatched, da Cisco (2025). Inglês básico.
-
-<a id="contato"></a>
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/-pedrobitencourt/) | [pedro.b1tencourt2801@gmail.com](mailto:pedro.b1tencourt2801@gmail.com) | [p3drobitencourt.github.io](https://p3drobitencourt.github.io)
-
-[Voltar ao início](#inicio)
+Spring Security, Docker, Angular e testes de integração. Já aparecem no ClickSmile, e estudo para dominar cada parte. Em 2026 concluí CCNA: Introduction to Networks, da Cisco, e AWS Academy Generative AI Foundations. Meu inglês é básico.
